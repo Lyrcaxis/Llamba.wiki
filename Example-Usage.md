@@ -1,4 +1,3 @@
-# Example Usage
 ###### (see [BatchingTest](https://github.com/Lyrcaxis/Llamba/blob/main/Tests/BatchingTest.cs) for in-project usage)
 
 ### curl:
