@@ -1,5 +1,3 @@
-# General Guide:
-
 Endpoints can be reached via HTTP Requests. Each endpoint has an associated query object that it expects as body, and writes back *something* as a Response.
 
 When marking `stream = true` in a query, the server will keep writing to the HTTP Response's body as soon as *some* info is available. Otherwise all at once on end.
